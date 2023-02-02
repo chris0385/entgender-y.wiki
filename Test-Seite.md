@@ -5,91 +5,91 @@ AnwältInnen -> Anwältys
 BefreierInnen
 Befreier*In
 
-Algerys AlgerierInnen
-Algery AlgerierInnen
-Andalusys AndalusierInnen
-Andalusy AndalusierInnen
-Anglokanadys AnglokanadierInnen
-Anglokanady AnglokanadierInnen
-Arys ArierInnen
-Ary ArierInnen
-Armenys ArmenierInnen
-Armeny ArmenierInnen
-Australys AustralierInnen
-Australy AustralierInnen
-Babylonys BabylonierInnen
-Babylony BabylonierInnen
-Befreys BefreierInnen
-Befrey BefreierInnen
-Belgys BelgierInnen
-Belgy BelgierInnen
-Bolivys BolivierInnen
-Bolivy BolivierInnen
-Bosnys BosnierInnen
-Bosny BosnierInnen
-Flaggoffizys FlaggoffizierInnen
-Flaggoffizy FlaggoffizierInnen
-Freys FreierInnen
-Frey FreierInnen
-Gallys GallierInnen
-Gally GallierInnen
-Harpunys HarpunierInnen
-Harpuny HarpunierInnen
-Illyrys IllyrierInnen
-Illyry IllyrierInnen
-Indonesys IndonesierInnen
-Indonesy IndonesierInnen
-Informationsoffizys InformationsoffizierInnen
-Informationsoffizy InformationsoffizierInnen
-Jordanys JordanierInnen
-Jordany JordanierInnen
-Jungoffizys JungoffizierInnen
-Jungoffizy JungoffizierInnen
-Juwelys JuwelierInnen
-Juwely JuwelierInnen
-Kalifornys KalifornierInnen
-Kaliforny KalifornierInnen
-Kanadys KanadierInnen
-Kanady KanadierInnen
-Kavalys KavalierInnen
-Kavaly KavalierInnen
-Kurys KurierInnen
-Kury KurierInnen
-Magys MagierInnen
-Magy MagierInnen
-Marineoffizys MarineoffizierInnen
-Marineoffizy MarineoffizierInnen
-Offizys OffizierInnen
-Offizy OffizierInnen
-Parlamentarys ParlamentarierInnen
-Parlamentary ParlamentarierInnen
-Passagys PassagierInnen
-Passagy PassagierInnen
-Patrizys PatrizierInnen
-Patrizy PatrizierInnen
-Pionys PionierInnen
-Piony PionierInnen
-Polynesys PolynesierInnen
-Polynesy PolynesierInnen
-Proletarys ProletarierInnen
-Proletary ProletarierInnen
-Schanghays SchanghaierInnen
-Schanghay SchanghaierInnen
-Schlesys SchlesierInnen
-Schlesy SchlesierInnen
-Schreys SchreierInnen
-Schrey SchreierInnen
-Sibirys SibirierInnen
-Sibiry SibirierInnen
-Skandinavys SkandinavierInnen
-Skandinavy SkandinavierInnen
-Spanys SpanierInnen
-Spany SpanierInnen
-Stabsoffizys StabsoffizierInnen
-Stabsoffizy StabsoffizierInnen
-Stabsunteroffizys StabsunteroffizierInnen
-Stabsunteroffizy StabsunteroffizierInnen
-Vegetarys VegetarierInnen
-Vegetary VegetarierInnen
-Äthiopys ÄthiopierInnen
-Äthiopy ÄthiopierInnen
+*  Algerys Algerierinnen
+*  Algery Algerierinnen
+*  Andalusys Andalusierinnen
+*  Andalusy Andalusierinnen
+*  Anglokanadys Anglokanadierinnen
+*  Anglokanady Anglokanadierinnen
+*  Arys Arierinnen
+*  Ary Arierinnen
+*  Armenys Armenierinnen
+*  Armeny Armenierinnen
+*  Australys Australierinnen
+*  Australy Australierinnen
+*  Babylonys Babylonierinnen
+*  Babylony Babylonierinnen
+*  Befreys Befreierinnen
+*  Befrey Befreierinnen
+*  Belgys Belgierinnen
+*  Belgy Belgierinnen
+*  Bolivys Bolivierinnen
+*  Bolivy Bolivierinnen
+*  Bosnys Bosnierinnen
+*  Bosny Bosnierinnen
+*  Flaggoffizys Flaggoffizierinnen
+*  Flaggoffizy Flaggoffizierinnen
+*  Freys Freierinnen
+*  Frey Freierinnen
+*  Gallys Gallierinnen
+*  Gally Gallierinnen
+*  Harpunys Harpunierinnen
+*  Harpuny Harpunierinnen
+*  Illyrys Illyrierinnen
+*  Illyry Illyrierinnen
+*  Indonesys Indonesierinnen
+*  Indonesy Indonesierinnen
+*  Informationsoffizys Informationsoffizierinnen
+*  Informationsoffizy Informationsoffizierinnen
+*  Jordanys Jordanierinnen
+*  Jordany Jordanierinnen
+*  Jungoffizys Jungoffizierinnen
+*  Jungoffizy Jungoffizierinnen
+*  Juwelys Juwelierinnen
+*  Juwely Juwelierinnen
+*  Kalifornys Kalifornierinnen
+*  Kaliforny Kalifornierinnen
+*  Kanadys Kanadierinnen
+*  Kanady Kanadierinnen
+*  Kavalys Kavalierinnen
+*  Kavaly Kavalierinnen
+*  Kurys Kurierinnen
+*  Kury Kurierinnen
+*  Magys Magierinnen
+*  Magy Magierinnen
+*  Marineoffizys Marineoffizierinnen
+*  Marineoffizy Marineoffizierinnen
+*  Offizys Offizierinnen
+*  Offizy Offizierinnen
+*  Parlamentarys Parlamentarierinnen
+*  Parlamentary Parlamentarierinnen
+*  Passagys Passagierinnen
+*  Passagy Passagierinnen
+*  Patrizys Patrizierinnen
+*  Patrizy Patrizierinnen
+*  Pionys Pionierinnen
+*  Piony Pionierinnen
+*  Polynesys Polynesierinnen
+*  Polynesy Polynesierinnen
+*  Proletarys Proletarierinnen
+*  Proletary Proletarierinnen
+*  Schanghays Schanghaierinnen
+*  Schanghay Schanghaierinnen
+*  Schlesys Schlesierinnen
+*  Schlesy Schlesierinnen
+*  Schreys Schreierinnen
+*  Schrey Schreierinnen
+*  Sibirys Sibirierinnen
+*  Sibiry Sibirierinnen
+*  Skandinavys Skandinavierinnen
+*  Skandinavy Skandinavierinnen
+*  Spanys Spanierinnen
+*  Spany Spanierinnen
+*  Stabsoffizys Stabsoffizierinnen
+*  Stabsoffizy Stabsoffizierinnen
+*  Stabsunteroffizys Stabsunteroffizierinnen
+*  Stabsunteroffizy Stabsunteroffizierinnen
+*  Vegetarys Vegetarierinnen
+*  Vegetary Vegetarierinnen
+*  Äthiopys Äthiopierinnen
+*  Äthiopy Äthiopierinnen
