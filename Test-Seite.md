@@ -96,4 +96,3 @@ Befreier*In
 *  Äthiopy ÄthiopierInnen
 
 ## Text
-Waren Sie in den 12 Monaten vor der Berichtswoche (16.01.2023 bis 22.01.2023) Schüler/-in, Auszubildende/-r oder Student/-in?
